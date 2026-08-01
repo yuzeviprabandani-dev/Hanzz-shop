@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Etok-etok Dodol Klambi | Online Shop Lucu</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+  body { background: #FFF8F0; color: #333; }
+  header { background: #FF6B9D; color: white; padding: 20px; text-align: center; }
+  header h1 { font-size: 28px; }
+  header p { font-size: 14px; margin-top: 5px; }
+  .container { max-width: 1100px; margin: auto; padding: 20px; }
+  .produk-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 20px; }
+  .produk { background: white; border-radius: 15px; padding: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); text-align: center; }
+  .produk img { width: 100%; height: 200px; object-fit: cover; border-radius: 10px; }
+  .produk h3 { margin: 10px 0; color: #FF6B9D; }
+  .harga { font-weight: bold; font-size: 18px; color: #2ECC71; }
+  .btn { background: #FF6B9D; color: white; border: none; padding: 10px 20px; border-radius: 20px; cursor: pointer; margin-top: 10px; }
+  .btn:hover { background: #E05585; }
+  footer { background: #333; color: white; text-align: center; padding: 15px; margin-top: 30px; }
+  .wa-btn { position: fixed; bottom: 20px; right: 20px; background: #25D366; color: white; padding: 12px 18px; border-radius: 50px; text-decoration: none; font-weight: bold; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🍭 Etok-etok Dodol Klambi 🧥</h1>
+  <p>Dodol manis, klambi lucu. Kabeh ono nang kene!</p>
+</header>
+
+<div class="container">
+  <h2 style="text-align:center;">Produk Terlaris</h2>
+  <div class="produk-grid">
+    
+    <div class="produk">
+      <img src="https://via.placeholder.com/300x200/FFB6C1/fff?text=Dodol+Stroberi" alt="Dodol Stroberi">
+      <h3>Dodol Stroberi Premium</h3>
+      <p>Leman, kenyal, rasane ngangenin</p>
+      <p class="harga">Rp 25.000</p>
+      <button class="btn" onclick="pesan('Dodol Stroberi Premium')">Pesan via WA</button>
+    </div>
+
+    <div class="produk">
+      <img src="https://via.placeholder.com/300x200/ADD8E6/fff?text=Kaos+Lucu" alt="Kaos Lucu">
+      <h3>Kaos "hitam"</h3>
+      <p>Kaos katun combed 30s, sablon DTF</p>
+      <p class="harga">Rp 89.000</p>
+      <button class="btn" onclick="pesan('Kaos Etok-etok')">Pesan via WA</button>
+    </div>
+
+    <div class="produk">
+      <img src="https://via.placeholder.com/300x200/90EE90/fff?text=Dodol+Kacang" alt="Dodol Kacang">
+      <h3>Dodol Kacang Wonogiri</h3>
+      <p>Asli Wonogiri, gurih manis pas</p>
+      <p class="harga">Rp 30.000</p>
+      <button class="btn" onclick="pesan('Dodol Kacang Wonogiri')">Pesan via WA</button>
+    </div>
+
+    <div class="produk">
+      <img src="https://via.placeholder.com/300x200/FFD700/fff?text=Hoodie" alt="Hoodie">
+      <h3>Hoodie Klambi Santai</h3>
+      <p>Bahan fleece tebel, anget & nyaman</p>
+      <p class="harga">Rp 150.000</p>
+      <button class="btn" onclick="pesan('Hoodie Klambi Santai')">Pesan via WA</button>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 hanzz shop | Wonogiri, Jawa Tengah</p>
+  <p>Order? Chat WA di pojok kanan bawah 👇</p>
+</footer>
+
+<a href="https://wa.me/6282334008469?text=Halo%20mau%20pesan%20di%20Etok-etok%20Dodol%20Klambi" class="wa-btn" target="_blank">Chat WA</a>
+
+<script>
+  function pesan(namaProduk) {
+    let noWA = "6282334008469"; 
+    let pesan = `Halo, saya mau pesan ${baju hitam} dari website hanzz shop`;
+    window.open(`https://wa.me/${noWA}?text=${encodeURIComponent(pesan)}`, '_blank');
+  }
+</script>
+
+</body>
+                                                  </html>
